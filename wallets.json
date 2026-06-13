@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "address": "0x394192B7df87A5743b151598216c6d7da97a461E",
+    "privateKey": "0x0d45cf9be45fadd77b8bacc427fa4df46626bb802afeb0af94e781b35208b78e",
+    "mnemonic": "music pumpkin agree cactus cause attack spawn saddle stage excuse sing chimney"
+  },
+  {
+    "id": 2,
+    "address": "0xB41E38258987d3716928852BFf06f1776BaAa4d9",
+    "privateKey": "0xc45b99d9663d6d5b0dc0017576d86ab9d08b1a6647cb817bce71826e36ecaca8",
+    "mnemonic": "mechanic mirror thunder ribbon warm retreat velvet just wealth wage athlete bonus"
+  },
+  {
+    "id": 3,
+    "address": "0x31f2d9b2FAdb8d39cb4f93E04d6fBce8d48a4F6B",
+    "privateKey": "0x0687b16af668b5e787751212136a62d6a3f3fa29ecf9b27402af51b6fa76f433",
+    "mnemonic": "inherit diamond unlock digital title trial trim loyal leopard increase fatigue kitchen"
+  },
+  {
+    "id": 4,
+    "address": "0xCC321e3A7699023EDDC65f981207917DDdc1C2F5",
+    "privateKey": "0x23fe30dc4c5217995a3f871351f565ab7c218e40526101f8bce0ca9508670490",
+    "mnemonic": "rural vapor fossil giggle minimum document evolve trumpet buyer skin floor simple"
+  },
+  {
+    "id": 5,
+    "address": "0x5A82C9CEC72d4471486c2063C259B1A1b4952B3b",
+    "privateKey": "0x32e6d1827798054d330e622fa55bf9a9d0132710913a9f371c15430eb2ee0b89",
+    "mnemonic": "load dash scissors ill hub flat word peasant worry abstract divorce elephant"
+  }
+]

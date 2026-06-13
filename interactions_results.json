@@ -1,0 +1,168 @@
+{
+  "timestamp": "2026-06-13T12:03:00.784Z",
+  "network": "ethereum-mainnet",
+  "token": {
+    "address": null,
+    "symbol": "ETH",
+    "decimals": 18,
+    "isNative": true
+  },
+  "wallets": [
+    {
+      "id": 1,
+      "address": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6"
+    },
+    {
+      "id": 2,
+      "address": "0x1b46b191fb8d291d50a926c644ee2e611c14132e"
+    }
+  ],
+  "scannedBlocks": {
+    "start": 25298430,
+    "end": 25308430
+  },
+  "interactions": [
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.239707463003024,
+      "symbol": "ETH",
+      "hash": "0x69978dd2c6be0d19df9435f119a1cb6394d1246fd178ef6f184e37b8f90c78d0",
+      "blockNumber": 25303373,
+      "timestamp": "2026-06-12T19:07:47.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    },
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.536779650104364,
+      "symbol": "ETH",
+      "hash": "0xd6aa513f7aadfd8b6f884991962e50ff242c1755359f5b87ccd4e5aa2e6214b9",
+      "blockNumber": 25308261,
+      "timestamp": "2026-06-13T11:28:59.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    },
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.298237278355349,
+      "symbol": "ETH",
+      "hash": "0x51ffcf1975ebaa8ea69efeedc5ab0330c43484857602adc6d5f698b6e965331a",
+      "blockNumber": 25308290,
+      "timestamp": "2026-06-13T11:34:47.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    },
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.357798886025325,
+      "symbol": "ETH",
+      "hash": "0x90a8d2187bd7c56544290193ac120e1bb2a264177a6b637560bcf2fa881c73f2",
+      "blockNumber": 25308346,
+      "timestamp": "2026-06-13T11:45:59.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    },
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.1670353848571708,
+      "symbol": "ETH",
+      "hash": "0x7fc833b5c26594805678271c27a67596595d09931e4219085c846052723936be",
+      "blockNumber": 25308360,
+      "timestamp": "2026-06-13T11:48:47.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    },
+    {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "amount": 0.011858048498906227,
+      "symbol": "ETH",
+      "hash": "0x12cfa9a5c15ffffc038a38a8da274a7ad6accfe0cc0ae4c4e58632fd36cf7bb0",
+      "blockNumber": 25308399,
+      "timestamp": "2026-06-13T11:56:35.000Z",
+      "isError": false,
+      "type": "ETH_TRANSFER"
+    }
+  ],
+  "summary": {
+    "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6→0x1b46b191fb8d291d50a926c644ee2e611c14132e": {
+      "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+      "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+      "total": 1.611416710844139,
+      "count": 6,
+      "txs": [
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.239707463003024,
+          "symbol": "ETH",
+          "hash": "0x69978dd2c6be0d19df9435f119a1cb6394d1246fd178ef6f184e37b8f90c78d0",
+          "blockNumber": 25303373,
+          "timestamp": "2026-06-12T19:07:47.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        },
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.536779650104364,
+          "symbol": "ETH",
+          "hash": "0xd6aa513f7aadfd8b6f884991962e50ff242c1755359f5b87ccd4e5aa2e6214b9",
+          "blockNumber": 25308261,
+          "timestamp": "2026-06-13T11:28:59.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        },
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.298237278355349,
+          "symbol": "ETH",
+          "hash": "0x51ffcf1975ebaa8ea69efeedc5ab0330c43484857602adc6d5f698b6e965331a",
+          "blockNumber": 25308290,
+          "timestamp": "2026-06-13T11:34:47.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        },
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.357798886025325,
+          "symbol": "ETH",
+          "hash": "0x90a8d2187bd7c56544290193ac120e1bb2a264177a6b637560bcf2fa881c73f2",
+          "blockNumber": 25308346,
+          "timestamp": "2026-06-13T11:45:59.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        },
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.1670353848571708,
+          "symbol": "ETH",
+          "hash": "0x7fc833b5c26594805678271c27a67596595d09931e4219085c846052723936be",
+          "blockNumber": 25308360,
+          "timestamp": "2026-06-13T11:48:47.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        },
+        {
+          "from": "0xbc3a36f1320c83d2c6eb444d9ef513c681a801c6",
+          "to": "0x1b46b191fb8d291d50a926c644ee2e611c14132e",
+          "amount": 0.011858048498906227,
+          "symbol": "ETH",
+          "hash": "0x12cfa9a5c15ffffc038a38a8da274a7ad6accfe0cc0ae4c4e58632fd36cf7bb0",
+          "blockNumber": 25308399,
+          "timestamp": "2026-06-13T11:56:35.000Z",
+          "isError": false,
+          "type": "ETH_TRANSFER"
+        }
+      ]
+    }
+  }
+}
