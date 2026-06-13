@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-06-13T09:03:39.310Z",
+  "network": "scroll",
+  "token": {
+    "address": "0x45Cfc4848D65e26eAD88214A4Ae35132819168f2",
+    "symbol": "TK70",
+    "decimals": 18,
+    "isNative": false
+  },
+  "wallets": [
+    {
+      "id": 1,
+      "address": "0x47dcd1fd17cf62526af4f2c8678aab3d43e36626"
+    },
+    {
+      "id": 2,
+      "address": "0x5b0237647b006b061ea3f5d9544880d898657b0a"
+    },
+    {
+      "id": 3,
+      "address": "0x99d60c9477cf2c1c8b127b3e627536c0a12b7be7"
+    }
+  ],
+  "balances": [
+    {
+      "address": "0x47dcd1fd17cf62526af4f2c8678aab3d43e36626",
+      "balance": "73.0"
+    },
+    {
+      "address": "0x5b0237647b006b061ea3f5d9544880d898657b0a",
+      "balance": "1030.3"
+    },
+    {
+      "address": "0x99d60c9477cf2c1c8b127b3e627536c0a12b7be7",
+      "balance": "96.7"
+    }
+  ],
+  "interactions": [],
+  "summary": {},
+  "stats": {
+    "totalWallets": 3,
+    "totalInteractions": 0,
+    "uniquePairs": 0,
+    "blockRange": {
+      "startBlock": 18560054,
+      "endBlock": 18561054
+    }
+  }
+}

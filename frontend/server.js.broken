@@ -1,0 +1,179 @@
+// =============================================================
+// frontend/server.js
+//
+// PURPOSE:
+//   A minimal HTTP server that serves the HTML frontend and
+//   exposes two API endpoints so the browser can read
+//   wallets.json and interactions.json from disk.
+//
+//   Why do we need a server?
+//   Browsers block direct file:// access to local files for
+//   security reasons. A tiny server bridges that gap.
+//
+// HOW TO RUN:
+//   node frontend/server.js
+//   Then open: http://localhost:3000
+// =============================================================
+
+const http = require("http");
+const fs   = require("fs");
+const path = require("path");
+
+const// =============================================================
+// frontend/server.js
+//
+// PURPOSE:
+//   A minimal HTTP server that serves the HTML frontend and
+//   exposes two API endpoints so the browser can read
+//   wallets.json and interactions.json from disk.
+//
+//   Why do we need a server?
+//   Browsers block direct file:// access to local files for
+//   security reasons. A tiny server bridges that gap.
+//
+// HOW TO RUN:
+//   node frontend/server.js
+//   Then open: http://localhost:3000
+// =============================================================
+
+const http = require("http");
+const fs   = require("fs");
+const path = require("path");
+
+const PORT = 3000;
+
+// MIME types for static file serving
+const MIME = {
+  ".html": "text/html",
+  ".js":   "application/javascript",
+  ".css":  "text/css",
+  ".json": "application/json",
+};
+
+// -----------------------------------------------
+// REQUEST HANDLER
+// -----------------------------------------------
+const server = http.createServer((req, res) => {
+  const url = req.url;
+
+  // ------- API: /api/wallets -------
+  // Returns wallets.json contents as JSON
+  if (url === "/api/wallets") {
+    try {
+      const data = fs.readFileSync(path.join(__dirname, "../wallets.json"), "utf-8");
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(data);
+    } catch (e) {
+      res.writeHead(404, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: "wallets.json not found. Run: node createWallets.js" }));
+    }
+    return;
+  }
+
+  // ------- API: /api/interactions -------
+  // Returns interactions.json if it exists (from a previous scan)
+  if (url === "/api/interactions") {
+    try {
+      const data = fs.readFileSync(path.join(__dirname, "../interactions.json"), "utf-8");
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(data);
+    } catch (e) {
+      // Not an error - user just hasn't run the scanner yet
+      res.writeHead(404, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: "interactions.json not found yet." }));
+    }
+    return;
+  }
+
+  // ------- STATIC FILE SERVING -------
+  // Serve index.html and any other static files in frontend/
+  let filePath = path.join(__dirname, url === "/" ? "index.html" : url);
+  const ext = path.extname(filePath);
+  const contentType = MIME[ext] || "text/plain";
+
+  try {
+    const content = fs.readFileSync(filePath);
+    res.writeHead(200, { "Content-Type": contentType });
+    res.end(content);
+  } catch (e) {
+    res.writeHead(404, { "Content-Type": "text/plain" });
+    res.end("404 Not Found: " + url);
+  }
+});
+
+server.listen(PORT, () => {
+  console.log(`\n🌐 Frontend server running at: http://localhost:${PORT}`);
+  console.log("\nAPI endpoints:");
+  console.log(`  GET /api/wallets       → reads wallets.json`);
+  console.log(`  GET /api/interactions  → reads interactions.json`);
+  console.log("\nOpen your browser to: http://localhost:3000");
+  console.log("\nPress Ctrl+C to stop.\n");
+}); PORT = 3000;
+
+// MIME types for static file serving
+const MIME = {
+  ".html": "text/html",
+  ".js":   "application/javascript",
+  ".css":  "text/css",
+  ".json": "application/json",
+};
+
+// -----------------------------------------------
+// REQUEST HANDLER
+// -----------------------------------------------
+const server = http.createServer((req, res) => {
+  const url = req.url;
+
+  // ------- API: /api/wallets -------
+  // Returns wallets.json contents as JSON
+  if (url === "/api/wallets") {
+    try {
+      const data = fs.readFileSync(path.join(__dirname, "../wallets.json"), "utf-8");
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(data);
+    } catch (e) {
+      res.writeHead(404, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: "wallets.json not found. Run: node createWallets.js" }));
+    }
+    return;
+  }
+
+  // ------- API: /api/interactions -------
+  // Returns interactions.json if it exists (from a previous scan)
+  if (url === "/api/interactions") {
+    try {
+      const data = fs.readFileSync(path.join(__dirname, "../interactions.json"), "utf-8");
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(data);
+    } catch (e) {
+      // Not an error - user just hasn't run the scanner yet
+      res.writeHead(404, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: "interactions.json not found yet." }));
+    }
+    return;
+  }
+
+  // ------- STATIC FILE SERVING -------
+  // Serve index.html and any other static files in frontend/
+  let filePath = path.join(__dirname, url === "/" ? "index.html" : url);
+  const ext = path.extname(filePath);
+  const contentType = MIME[ext] || "text/plain";
+
+  try {
+    const content = fs.readFileSync(filePath);
+    res.writeHead(200, { "Content-Type": contentType });
+    res.end(content);
+  } catch (e) {
+    res.writeHead(404, { "Content-Type": "text/plain" });
+    res.end("404 Not Found: " + url);
+  }
+});
+
+server.listen(PORT, () => {
+  console.log(`\n🌐 Frontend server running at: http://localhost:${PORT}`);
+  console.log("\nAPI endpoints:");
+  console.log(`  GET /api/wallets       → reads wallets.json`);
+  console.log(`  GET /api/interactions  → reads interactions.json`);
+  console.log("\nOpen your browser to: http://localhost:3000");
+  console.log("\nPress Ctrl+C to stop.\n");
+});
